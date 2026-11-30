@@ -28,7 +28,7 @@ profiles:
     content: zach-shike.md
     image_circular: false # crops the image to make it circular
   - align: right
-    image: headshot-placeholder.jpg
+    image: headshot-bowen.jpeg
     content: undergrad-bowen.md
     image_circular: false # crops the image to make it circular
   - align: right
