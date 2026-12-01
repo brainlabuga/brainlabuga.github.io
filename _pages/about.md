@@ -47,8 +47,8 @@ The BRAIN Lab at the University of Georgia, directed by Dr. Max Herzberg, is a d
 
 <div class="row my-4 align-items-center">
   <!-- Profile Image Column -->
-  <div class="col-md-4 text-center">
-    <img src="assets/img/lab-logo-new.png" class="img-fluid z-depth-1" alt="Lab Logo">
+ <div class="col-md-4 text-center">
+    <img src="assets/img/lab-logo-new.jpeg" class="img-fluid z-depth-1" alt="Lab Logo" style="max-width: 180px;">
   </div>
 
   <!-- Caption / Address Column -->
